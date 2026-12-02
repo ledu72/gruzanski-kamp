@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pošalji upit za termin | Gružanski kamp</title>
+<meta name="description" content="Pošaljite upit za boravak u ribolovačkoj vikendici na Gružanskom jezeru. Izaberite termin i broj osoba, a mi vam javljamo slobodne datume i cenu.">
+<link rel="canonical" href="https://gruzanskikamp.rs/kontakt.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Glavna navigacija">
+    <a class="logo" href="index.html">Gružanski kamp</a>
+    <button class="burger" aria-label="Otvori meni" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html#vikendica">Vikendica</a></li>
+      <li><a href="index.html#galerija">Galerija</a></li>
+      <li><a href="index.html#pitanja">Pitanja</a></li>
+      <li><a href="kontakt.html">Pošalji upit</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <div class="page-head wrap head">
+    <p class="eyebrow">Upit za boravak</p>
+    <h1>Rezervišite svoje mesto na jezeru</h1>
+    <p>Četiri kratka koraka, a upit stiže direktno na naš WhatsApp. Možete nas i pozvati: <a href="tel:+381615510798">061 551 0798</a>.</p>
+  </div>
+  <section style="padding-top:16px">
+    <div class="wrap">
+      <form class="wizard" id="wizard" novalidate>
+        <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+
+        <div class="step active" data-step="1">
+          <h2 style="font-size:1.5rem">Šta planirate?</h2>
+          <div class="choices">
+            <button type="button" class="choice" data-name="tip" data-value="Vikend ribolov">Vikend ribolov (2 do 3 noći)</button>
+            <button type="button" class="choice" data-name="tip" data-value="Duži boravak">Duži ribolovački boravak</button>
+            <button type="button" class="choice" data-name="tip" data-value="Jednodnevni ribolov">Jednodnevni ribolov</button>
+            <button type="button" class="choice" data-name="tip" data-value="Odmor u prirodi">Odmor u prirodi, bez ribolova</button>
+          </div>
+        </div>
+
+        <div class="step" data-step="2">
+          <h2 style="font-size:1.5rem">Koliko vas dolazi?</h2>
+          <div class="choices two">
+            <button type="button" class="choice" data-name="osobe" data-value="1">Sam/a</button>
+            <button type="button" class="choice" data-name="osobe" data-value="2">Dvoje</button>
+            <button type="button" class="choice" data-name="osobe" data-value="3-4">3 do 4 osobe</button>
+            <button type="button" class="choice" data-name="osobe" data-value="5+">5 ili više</button>
+          </div>
+          <div class="row"><button type="button" class="btn btn-light back">← Nazad</button></div>
+        </div>
+
+        <div class="step" data-step="3">
+          <h2 style="font-size:1.5rem">Kada želite da dođete?</h2>
+          <div class="choices">
+            <button type="button" class="choice" data-name="kada" data-value="Ovaj vikend">Što pre, ovaj ili sledeći vikend</button>
+            <button type="button" class="choice" data-name="kada" data-value="U narednih mesec dana">U narednih mesec dana</button>
+            <button type="button" class="choice" data-name="kada" data-value="Planiram unapred">Planiram unapred</button>
+          </div>
+          <label class="field">Okvirni datumi (opciono)<input name="datumi" placeholder="npr. 14. do 16. maj"></label>
+          <div class="row"><button type="button" class="btn btn-light back">← Nazad</button><button type="button" class="btn btn-primary next">Nastavi →</button></div>
+        </div>
+
+        <div class="step" data-step="4">
+          <h2 style="font-size:1.5rem">Vaši podaci</h2>
+          <label class="field">Ime i prezime<input name="ime" autocomplete="name" required></label>
+          <label class="field">Telefon<input name="telefon" type="tel" autocomplete="tel" required></label>
+          <label class="field">Email (opciono)<input name="email" type="email" autocomplete="email"></label>
+          <label class="field">Poruka (opciono)<textarea name="poruka" rows="4" placeholder="Tehnika ribolova, pitanja o čamcu, dolasku..."></textarea></label>
+          <p class="err" id="err" role="alert"></p>
+          <div class="row"><button type="button" class="btn btn-light back">← Nazad</button><button type="submit" class="btn btn-primary" id="submit">Pošalji na WhatsApp</button></div>
+          <p style="font-size:14px">Slanjem prihvatate <a href="privatnost.html">politiku privatnosti</a>.</p>
+        </div>
+
+        <div class="done" id="done">
+          <h2 style="font-size:1.6rem">Još samo jedan korak</h2>
+          <p>Otvorio se WhatsApp sa vašim upitom. Pritisnite <strong>Pošalji</strong> u WhatsApp-u i javljamo vam se sa slobodnim terminima.</p>
+          <a class="btn btn-primary" id="waLink" href="#" target="_blank" rel="noopener" style="justify-self:center">Otvori WhatsApp ponovo →</a>
+          <p style="font-size:14px">Nemate WhatsApp? Pozovite <a href="tel:+381615510798">061 551 0798</a>.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div><a class="logo" href="index.html">Gružanski kamp</a><p style="margin-top:12px;max-width:320px">Ribolovačka vikendica na obali Gružanskog jezera, kod turskih bunara.</p></div>
+      <div style="display:grid;gap:8px"><a href="tel:+381615510798">061 551 0798</a><a href="https://www.instagram.com/gruzanski_kamp" target="_blank" rel="noopener">Instagram</a><a href="https://maps.app.goo.gl/kUXHhzBHR88NRj4P8" target="_blank" rel="noopener">Lokacija na mapi</a></div>
+    </div>
+    <div class="foot-bot"><span>© 2026 Gružanski kamp</span><a href="privatnost.html">Politika privatnosti</a></div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
